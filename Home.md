@@ -1,8 +1,7 @@
 ## <a name="nsiqlp"></a>创建边缘实例
 登录[阿里云物联网平台](https://iot.console.aliyun.com/data_board)，选择 **边缘计算** ->[ 边缘实例](https://iot.console.aliyun.com/edge_groups)。
 
-
-![image.png](https://cdn.nlark.com/lark/0/2018/png/16055/1544060243603-d6e230d3-3c4e-4d52-b642-0ac0d13a5308.png)
+![xx](https://cdn.nlark.com/lark/0/2018/png/16055/1544088950216-f5762948-91ed-4b9f-9115-aa158467b611.png)
 
 选择 **新增实例 **，输入**实例名称**后，可以选择已存在的**网关产品**或者**新建网关产品**。
 
