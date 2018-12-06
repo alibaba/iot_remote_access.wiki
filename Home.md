@@ -59,7 +59,7 @@
 
 ![image.png | left | 827x517](https://cdn.nlark.com/lark/0/2018/png/16055/1544076290124-a32e5644-51be-4213-ad89-e3f38aa42e61.png "")
 
-在终端里，键入以下 **命令 **并 **回车 **:
+在终端里，键入以下命令并回车:
 ```plain
 curl -O http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC/auto_run.sh && chmod +x auto_run.sh
 ```
