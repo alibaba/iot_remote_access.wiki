@@ -530,7 +530,60 @@ wget http://aliyun-iotedge.oss-cn-hangzhou.aliyuncs.com/link-iot-edge.sh
 
 
 ### <a name="kxswnv"></a>2.2.5 远程WINDOWS桌面访问
-敬请期待。
+我们在Mac里面通过VirtualBox运行了一个windows系统，并开启windows远程桌面访问。
+
+
+![image.png | left | 747x472](https://cdn.nlark.com/lark/0/2018/png/16055/1544148674541-3dcb666d-d874-465e-ae53-247dd05d5a87.png "")
+
+我们测试一下，用mac的远程桌面是不是可以直接访问上图的 3389 端口，如果可以访问，表面设置成功。
+输入127.0.0.1:3389，点击连接。
+
+
+![image.png | left | 620x201](https://cdn.nlark.com/lark/0/2018/png/16055/1544148988582-dffae9c5-1364-41ca-8eb9-445a36797c57.png "")
+
+可以看到下面的页面,忽略警告，点击连接。
+
+
+![image.png | left | 747x457](https://cdn.nlark.com/lark/0/2018/png/16055/1544149041865-9ce9ac8b-4d45-4dfe-a4e3-098c90d1e244.png "")
+
+就能看到远程桌面的结果：
+
+
+![image.png | left | 747x453](https://cdn.nlark.com/lark/0/2018/png/16055/1544149099324-248ee690-3240-482e-aac4-a33f6d94399d.png "")
+
+现在我们来模拟通过跨公网的方式，远程访问windows系统。
+首先，修改remote\_terminal.json文件，将listen\_port的值改成 3389 ，也就是我们影射的windows远程桌面的地址。
+
+
+![image.png | left | 554x179](https://cdn.nlark.com/lark/0/2018/png/16055/1544149259581-c5354c33-0471-408b-b539-da151b4a3a95.png "")
+
+然后重启一下RemoteTerminalDaemon：
+
+
+![image.png | left | 747x307](https://cdn.nlark.com/lark/0/2018/png/16055/1544151084261-993b2677-88e0-4e33-8327-ce6f3734b5e2.png "")
+
+接下来，启动远程调试助手，输入设备的三元组:
+
+
+![image.png | left | 747x560](https://cdn.nlark.com/lark/0/2018/png/16055/1544151134395-17d3e137-5a75-4457-b887-7ad08f1f35ce.png "")
+
+最后，我们用系统自带的远程桌面工具访问本地的 7777 端口试试:
+
+
+![image.png | left | 747x243](https://cdn.nlark.com/lark/0/2018/png/16055/1544151163034-5cdb8eaa-ee3f-4be3-9c43-82f9fde17464.png "")
+
+
+
+![image.png | left | 747x457](https://cdn.nlark.com/lark/0/2018/png/16055/1544151172163-6a016ca5-759f-4b82-a062-9fde7c6fa7ca.png "")
+
+
+
+![image.png | left | 747x576](https://cdn.nlark.com/lark/0/2018/png/16055/1544151190698-310704b6-5ba4-4766-90b6-b5a2e129ca4a.png "")
+
+
+如上图所看到的，我们也能远程访问啦！这意味着，如果设备是windows系统，在设备上运行我们的软件，就能实现跨公网访问局域网中的设备！
+
+
 ### <a name="8umgmn"></a>2.2.6 远程ANDROID ADB访问
 敬请期待。
 # <a name="abqedu"></a>3. FAQ
