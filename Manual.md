@@ -141,7 +141,7 @@
         </td>
         <td rowspan="1" colSpan="1">
           <div data-type="p">
-            <a target="_blank" rel="noopener noreferrer nofollow" href="https://asdf.html" class="bi-link">下载链接</a>
+            <a target="_blank" rel="noopener noreferrer nofollow" href="https://github.com/alibaba/iot_remote_access/archive/2.0.zip" class="bi-link">下载链接</a>
           </div>
         </td>
         <td rowspan="1" colSpan="1">
