@@ -535,7 +535,7 @@ wget http://aliyun-iotedge.oss-cn-hangzhou.aliyuncs.com/link-iot-edge.sh
 
 ![image.png | left | 747x472](https://cdn.nlark.com/lark/0/2018/png/16055/1544148674541-3dcb666d-d874-465e-ae53-247dd05d5a87.png "")
 
-我们测试一下，用mac的远程桌面是不是可以直接访问上图的 3389 端口，如果可以访问，表面设置成功。
+我们测试一下，用mac的远程桌面是不是可以直接访问上图的 3389 端口，如果可以访问，表明设置成功。
 输入127.0.0.1:3389，点击连接。
 
 
