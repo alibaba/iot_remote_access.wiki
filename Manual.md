@@ -99,7 +99,7 @@
 
 ## <a name="zek3vh"></a>1.1 源码编译
 ### <a name="mr3yph"></a>1.1.1 Github
-`git clone https://github.com/xiaowenhuyuehu/remote_access.git`
+`git clone https://github.com/alibaba/iot_remote_access`
 ### <a name="bevgsz"></a>1.1.2 源码包
 
 <div class="bi-table">
@@ -192,7 +192,7 @@
 </div>
 
 ### <a name="lq5xbh"></a>1.1.3 编译方法
-以下基于 Ubuntu 进行演示，如需交叉编译，详细步骤请参考[Github](https://github.com/xiaowenhuyuehu/remote_access)上的介绍。
+以下基于 Ubuntu 进行演示，如需交叉编译，详细步骤请参考[Github](https://github.com/alibaba/iot_remote_access)上的介绍。
 * 安装scons
 `sudo apt-get install -y scons`
 
