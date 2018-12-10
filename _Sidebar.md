@@ -11,6 +11,8 @@
 ### [移植到MacOS平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-macos.md)
 ### [第三方库交叉编译](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-compile-3rd-libs.md)
 ## 远程访问
+### [远程SSH访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#211-%E8%BF%9C%E7%A8%8Bssh%E7%99%BB%E9%99%86)
+### [远程SFTP文件管理](https://github.com/alibaba/iot_remote_access/wiki/Manual#212-%E8%BF%9C%E7%A8%8Bsftp%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86)
 ### [远程Telnet访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#224-%E8%BF%9C%E7%A8%8Btelnet%E7%99%BB%E9%99%86)
 ### [Windows远程桌面访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#225-%E8%BF%9C%E7%A8%8Bwindows%E6%A1%8C%E9%9D%A2%E8%AE%BF%E9%97%AE)
 ### [远程Android ADB访问](https://github.com/alibaba/iot_remote_access)
