@@ -9,7 +9,7 @@
 ### [移植到ARM平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-arm.md)
 ### [移植到Ubuntu平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-ubuntu.md)
 ### [移植到MacOS平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-macos.md)
-### [第三方库交叉编译](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-compile-3rd-libs.md)
+### [移植到其他平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-cross-compile.md)
 ## 远程访问
 ### [远程SSH访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#211-%E8%BF%9C%E7%A8%8Bssh%E7%99%BB%E9%99%86)
 ### [远程SFTP文件管理](https://github.com/alibaba/iot_remote_access/wiki/Manual#212-%E8%BF%9C%E7%A8%8Bsftp%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86)
