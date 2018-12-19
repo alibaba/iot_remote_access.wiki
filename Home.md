@@ -101,6 +101,8 @@ curl -O http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC
 ![image.png | left | 827x399](https://cdn.nlark.com/lark/0/2018/png/16055/1544077195981-a0b7e458-c004-4d56-b4be-23fbf4ada8bf.png "")
 
 在远程文件管理页面里，用户可以自由上传/下载文件。
+
 如果需要将设备数据上云，需要单独集成阿里云物联网套件SDK: [LinkKit C SDK](https://github.com/aliyun/iotkit-embedded)
+
 更多内容请参考 使用手册 或钉钉扫描咨询。
 ![asdf](https://camo.githubusercontent.com/bc61a578aa686d36c550ee657498786a0afdffdf/68747470733a2f2f63646e2e6e6c61726b2e636f6d2f6c61726b2f302f323031382f706e672f31363035352f313534333838383432313239332d36643638663830632d376261362d343363362d383737372d6331636365623035643834642e706e67)
