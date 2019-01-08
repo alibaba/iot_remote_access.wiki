@@ -49,7 +49,7 @@
 > 2. 如果需要支持新平台，请在github上提issue。
 > 3. 二进制版本不支持用户自定义裁剪，如果需要个性化配置，请参考移植指南。
 > 4. 二进制软件包使用指南，请参考: [二进制软件包使用指南](https://)
-> 5. **[阿里云远程连接和远程文件管理功能](https://help.aliyun.com/document_detail/99135.html)**依赖设备上的SSH服务，请确保设备的loop 127.0.0.1端口可访问，且开启了SSH服务，如果监听端口不是22，需要手动修改remote_terminal.json的listen_port端口。
+> 5. [阿里云远程连接和远程文件管理功能](https://help.aliyun.com/document_detail/99135.html)依赖设备上的SSH服务，请确保设备的loop 127.0.0.1端口可访问，且开启了SSH服务，如果监听端口不是22，需要手动修改remote_terminal.json的listen_port端口。
 
 ## 远程访问助手
 
