@@ -37,10 +37,10 @@
 
 | Linux(包括Android) | Windows | MacOS |
 | -------- | -------- | -------- |
-| [ARM V7 软浮点](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/arm-linux-gnueabi/iot-edge-armv7.tar.gz)     | [Win7以上 32位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win32.zip)     | [OSX 10.10以上](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC/iot_gateway_start_lite.sh)     |
-| [ARM V7 硬浮点](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/arm-linux-gnueabihf/iot-edge-armv7-hf.tar.gz)     | [Win7以上 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win64.zip)     |      |
-| [ARM V8 ](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/aarch64-linux-gnu/iot-edge-aarch64.tar.gz)     |      |      |
-| [X64 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC/iot_gateway_start_lite.sh)     |      |      |
+| [ARM V7 软浮点](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/arm-linux-gnueabi/iot-edge-lite-armv7.tar.gz)     | [Win7以上 32位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win32.zip)     | [OSX 10.10以上](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%84%9A%E6%9C%AC/iot_gateway_start_lite.sh)     |
+| [ARM V7 硬浮点](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/arm-linux-gnueabihf/iot-edge-lite-armv7-hf.tar.gz)     | [Win7以上 64位](http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win64.zip)     |      |
+| [ARM V8 ](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/aarch64-linux-gnu/iot-edge-lite-aarch64.tar.gz)     |      |      |
+| [X64 64位](http://iotedge-packet-daily-build.oss-cn-hangzhou.aliyuncs.com/x86-64-linux-gnu/iot-edge-lite-x86-64.tar.gz)     |      |      |
 
 > 一些说明
 > 1. 上表会持续更新，默认是最新版本。
