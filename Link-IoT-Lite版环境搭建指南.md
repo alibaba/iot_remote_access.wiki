@@ -1,4 +1,3 @@
-# Link IoT Edge环境搭建指南
 
 本文以x86 Linux为例，演示如何搭建Link IoT Edge Lite版本运行环境。总体说来用户有以下两种方式使用Link IoT Edge Lite版本:
 
