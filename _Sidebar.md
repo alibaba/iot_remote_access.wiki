@@ -17,4 +17,18 @@
 ### [配置文件详解](https://www.yuque.com/yuehu/link_iot_edge_lite/lo4ugz)
 ## 软件部署指南
 ### 设备侧
-#### []()
+#### [ARM Linux部署手册](https://www.yuque.com/yuehu/link_iot_edge_lite/yrtgp0)
+#### [Android 部署手册](https://www.yuque.com/yuehu/link_iot_edge_lite/fz2ole)
+#### [X86 Linux 部署手册](https://www.yuque.com/yuehu/link_iot_edge_lite/avuqtq)
+#### [MacOS 部署手册](https://www.yuque.com/yuehu/link_iot_edge_lite/puyxgu)
+#### [Windows部署手册](https://www.yuque.com/yuehu/link_iot_edge_lite/qbsh53)
+### PC桌面侧远程访问助手
+#### [Windows/MacOS使用手册](https://www.yuque.com/yuehu/link_iot_edge_lite/sd4lb0)
+#### [X86 Linux(Ubuntu/CentOS)使用手册](https://www.yuque.com/yuehu/link_iot_edge_lite/rc4vbn)
+## 常见问题
+#### [收费及使用限制相关](https://www.yuque.com/yuehu/link_iot_edge_lite/wkap62)
+#### [软件包相关](https://www.yuque.com/yuehu/link_iot_edge_lite/oqqnbc)
+#### [源码编译相关](https://www.yuque.com/yuehu/link_iot_edge_lite/cgdfve)
+#### [设备上云相关](https://www.yuque.com/yuehu/link_iot_edge_lite/rg3e7b)
+#### [兼容性测试相关](https://www.yuque.com/yuehu/link_iot_edge_lite/fm0ap9)
+## 联系我们
