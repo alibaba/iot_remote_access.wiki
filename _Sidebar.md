@@ -1,20 +1,20 @@
-# 快速入门
-## [创建边缘实例](https://github.com/alibaba/iot_remote_access/wiki#%E5%88%9B%E5%BB%BA%E8%BE%B9%E7%BC%98%E5%AE%9E%E4%BE%8B)
-## [获取三元组](https://github.com/alibaba/iot_remote_access/wiki#%E8%8E%B7%E5%8F%96%E4%B8%89%E5%85%83%E7%BB%84)
-## [一键安装](https://github.com/alibaba/iot_remote_access/wiki#%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
-## [运行](https://github.com/alibaba/iot_remote_access/wiki#%E8%BF%90%E8%A1%8C)
-## [远程访问](https://github.com/alibaba/iot_remote_access/wiki#%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE)
-# [更多](https://github.com/alibaba/iot_remote_access/wiki/Manual)
+# 产品介绍
+## [产品架构](https://www.yuque.com/yuehu/link_iot_edge_lite/lzyxa2#bc04b5f6)
+## [业务架构](https://www.yuque.com/yuehu/link_iot_edge_lite/lzyxa2#5a5451b5)
+## [3分钟快速入门](https://www.yuque.com/yuehu/link_iot_edge_lite/lzyxa2#e11d9bba)
+## 软件下载
+### [设备侧软件下载](https://www.yuque.com/yuehu/link_iot_edge_lite/lzyxa2#85f088b6)
+### [PC侧远程访问助手下载](https://www.yuque.com/yuehu/link_iot_edge_lite/lzyxa2#5b9427d2)
 ## 源码编译
-### [移植到ARM平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-arm.md)
-### [移植到Ubuntu平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-ubuntu.md)
-### [移植到MacOS平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-crosscompile-for-macos.md)
-### [移植到其他平台](https://github.com/alibaba/iot_remote_access/blob/master/docs/howto-cross-compile.md)
-## 远程访问
-### [远程SSH访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#211-%E8%BF%9C%E7%A8%8Bssh%E7%99%BB%E9%99%86)
-### [远程SFTP文件管理](https://github.com/alibaba/iot_remote_access/wiki/Manual#212-%E8%BF%9C%E7%A8%8Bsftp%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86)
-### [远程Telnet访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#224-%E8%BF%9C%E7%A8%8Btelnet%E7%99%BB%E9%99%86)
-### [Windows远程桌面访问](https://github.com/alibaba/iot_remote_access/wiki/Manual#225-%E8%BF%9C%E7%A8%8Bwindows%E6%A1%8C%E9%9D%A2%E8%AE%BF%E9%97%AE)
-### [远程Android ADB访问](https://github.com/alibaba/iot_remote_access)
-
-
+### [ARM Linux交叉编译](https://www.yuque.com/yuehu/link_iot_edge_lite/rplnce)
+### [MIPS Linux交叉编译](https://www.yuque.com/yuehu/link_iot_edge_lite/rpk1tg)
+### [X86 Linux编译](https://www.yuque.com/yuehu/link_iot_edge_lite/gni6y8)
+### [MacOS 编译](https://www.yuque.com/yuehu/link_iot_edge_lite/ct6gi9)
+### [编译系统介绍](https://www.yuque.com/yuehu/link_iot_edge_lite/xft9x9#779ed145)
+### [性能优化介绍](https://www.yuque.com/yuehu/link_iot_edge_lite/xft9x9#db6fae70)
+### [目录结构介绍](https://www.yuque.com/yuehu/link_iot_edge_lite/xft9x9#3bd2c012)
+### [编译生成物介绍](https://www.yuque.com/yuehu/link_iot_edge_lite/xft9x9#89696154)
+### [配置文件详解](https://www.yuque.com/yuehu/link_iot_edge_lite/lo4ugz)
+## 软件部署指南
+### 设备侧
+#### []()
