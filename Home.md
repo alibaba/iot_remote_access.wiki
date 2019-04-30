@@ -147,7 +147,7 @@
         <p><a href="http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/arm-linux-gnueabi/link-iot-edge-lite-armv7-v1.8.1.tar.gz?spm=a2c4g.11186623.2.16.1e612940D96jT8&amp;file=link-iot-edge-lite-armv7-v1.8.1.tar.gz" target="_blank">ARM v7 软浮点</a></p>
       </td>
       <td>
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/yrtgp0" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/102776.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -155,7 +155,7 @@
         <p><a href="http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/arm-linux-gnueabihf/link-iot-edge-lite-armv7-hf-v1.8.1.tar.gz?spm=a2c4g.11186623.2.17.1e612940D96jT8&amp;file=link-iot-edge-lite-armv7-hf-v1.8.1.tar.gz" target="_blank">ARM v7 硬浮点</a></p>
       </td>
       <td>
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/yrtgp0" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/102776.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -163,7 +163,7 @@
         <p><a href="http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/aarch64-linux-gnu/link-iot-edge-lite-aarch64-v1.8.1.tar.gz?spm=a2c4g.11186623.2.18.1e612940D96jT8&amp;file=link-iot-edge-lite-aarch64-v1.8.1.tar.gz" target="_blank">ARM v8</a></p>
       </td>
       <td colspan="1">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/yrtgp0" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/102776.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -171,7 +171,7 @@
         <p><a href="http://link-iot-edge-packet.oss-cn-shanghai.aliyuncs.com/x86-64-linux-gnu/link-iot-edge-lite-x86-64-v1.8.1.tar.gz?spm=a2c4g.11186623.2.19.1e612940D96jT8&amp;file=link-iot-edge-lite-x86-64-v1.8.1.tar.gz" target="_blank">X86 64 位</a></p>
       </td>
       <td colspan="1" style="background-color: #F5F5F5;">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/avuqtq" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/102776.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -184,7 +184,7 @@
         <p><a href="http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win32.zip?spm=a2c4g.11186623.2.21.1e612940D96jT8&amp;file=RemoteAccessDaemon_Win32.zip" target="_blank">Win7 以上 32 位</a></p>
       </td>
       <td colspan="1">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/qbsh53" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/111834.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -192,7 +192,7 @@
         <p><a href="http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/Windows%E7%89%88%E6%9C%AC/RemoteAccessDaemon_Win64.zip?spm=a2c4g.11186623.2.20.1e612940D96jT8&amp;file=RemoteAccessDaemon_Win64.zip" target="_blank">Win7 以上 64 位</a></p>
       </td>
       <td colspan="1" style="background-color: #F5F5F5;">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/qbsh53" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/111834.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -203,7 +203,7 @@
         <p><a href="http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E8%AE%BE%E5%A4%87%E4%BE%A7%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F/MacOS%E7%89%88/iot-edge-macos.tar.gz" target="_blank">OSX 10.10以上</a></p>
       </td>
       <td colspan="1">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/puyxgu" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/112255.html" target="_blank">链接</a></p>
       </td>
     </tr>
   </tbody>
@@ -252,7 +252,7 @@
         <p><a href="http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux32" target="_blank">X86 32位命令行版</a></p>
       </td>
       <td rowspan="1">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/rc4vbn" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/112429.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
@@ -260,7 +260,7 @@
         <p><a href="http://remote-access-oxs.oss-cn-shanghai.aliyuncs.com/%E6%A1%8C%E9%9D%A2%E7%89%88%E8%BF%9C%E7%A8%8B%E8%AE%BF%E9%97%AE%E5%8A%A9%E6%89%8B/Ubuntu%E7%89%88%E6%9C%AC/iotx_ssh_agent_linux64" target="_blank">X86 64位命令行版</a></p>
       </td>
       <td rowspan="1" style="background-color: #F5F5F5;">
-        <p><a href="https://www.yuque.com/yuehu/link_iot_edge_lite/rc4vbn" target="_blank">链接</a></p>
+        <p><a href="https://help.aliyun.com/document_detail/112429.html" target="_blank">链接</a></p>
       </td>
     </tr>
     <tr>
