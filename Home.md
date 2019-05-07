@@ -21,7 +21,7 @@
   <ol style="padding-left: 2em;">
     <li>建议将本功能作为一个<strong>独立进程</strong>部署在设备上，这样才能保证真正的通道独立。</li>
     <li>阿里云物联网平台数据通道不限于MQTT协议，也可以使用CoAP/HTTP等多种协议。详细介绍请参考: <a href="https://help.aliyun.com/document_detail/30540.html" target="_blank">设备多协议链接</a> 。</li>
-    <li>LInk IoT Edge 开源版本并未整合数据通道，开发者可以根据实际情况，选择适合自己的多语言SDK(C/Android/NodeJS/Java/Python/IOS)完成数据上云，详细介绍请参考: <a href="https://help.aliyun.com/document_detail/42648.html" target="_blank">设备端SDK</a> 。</li>
+    <li>LInk IoT Edge 开源版本并未整合数据通道，所以开发者仅集成本软件后，在物联网平台上无法看到设备在线，仅能看到远程连接按钮可用，开发者可以根据实际情况，选择适合自己的多语言SDK(C/Android/NodeJS/Java/Python/IOS)完成数据上云，详细介绍请参考: <a href="https://help.aliyun.com/document_detail/42648.html" target="_blank">设备端SDK</a> 。</li>
     <li>为便于嵌入式设备集成，我们也clone了一份<a href="https://github.com/aliyun/iotkit-embedded" target="_blank">物联网套件c版本SDK</a>并集成了本软件，开发者也可以选择基于<a href="https://github.com/xiaowenhuyuehu/iotkit-embedded" target="_blank">此版本</a>进行一键编译。</li>
   </ol>
 </blockquote>
